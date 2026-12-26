@@ -1,33 +1,21 @@
 {
   "name": "bhaskara-react",
   "version": "0.1.0",
-  "homepage": "https://victorsouza02.github.io/Bhaskara-React",
   "private": true,
   "dependencies": {
-    "@testing-library/jest-dom": "^5.16.5",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
-    "gh-pages": "^5.0.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-router-dom": "^6.9.0",
-    "react-scripts": "^5.0.1",
-    "tw-elements": "^1.0.0-beta1",
-    "web-vitals": "^2.1.4"
+    "gh-pages": "^6.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.8",
+    "tw-elements": "1.0.0-beta1"
   },
   "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+    "deploy": "gh-pages -d build"
   },
   "browserslist": {
     "production": [
@@ -42,11 +30,10 @@
     ]
   },
   "devDependencies": {
-    "tailwindcss": "^3.2.7"
-  },
-  "overrides": {
-    "renderkid": {
-      "domutils": "2.7.0"
-    }
+    "@vitejs/plugin-react": "^6.4.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.35",
+    "tailwindcss": "~3.2.7",
+    "vite": "^8.4.6"
   }
 }
