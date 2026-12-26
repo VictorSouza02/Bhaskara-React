@@ -43,5 +43,10 @@
   },
   "devDependencies": {
     "tailwindcss": "^3.2.7"
+  },
+  "overrides": {
+    "renderkid": {
+      "domutils": "2.7.0"
+    }
   }
 }
